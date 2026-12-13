@@ -1,0 +1,14 @@
+[
+  { "term": "notebook", "minPrice": 0, "maxPrice": 6000 },
+  { "term": "smartphone", "minPrice": 100, "maxPrice": 3000 },
+  { "term": "headphone", "minPrice": 0, "maxPrice": 2000 },
+  { "term": "keyboard", "minPrice": 50, "maxPrice": 5000 },
+  { "term": "monitor", "minPrice": 500, "maxPrice": 6000 },
+  { "term": "livro", "minPrice": 0, "maxPrice": 1500 },
+  { "term": "cadeira", "minPrice": 200, "maxPrice": 4000 },
+  { "term": "camera", "minPrice": 0, "maxPrice": 6000 },
+  { "term": "tv", "minPrice": 1000, "maxPrice": 6000 },
+  { "term": "shoes", "minPrice": 0, "maxPrice": 2500 },
+  { "term": "pro", "minPrice": 0, "maxPrice": 6000 },
+  { "term": "wireless", "minPrice": 300, "maxPrice": 5000 }
+]
